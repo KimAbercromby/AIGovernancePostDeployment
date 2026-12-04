@@ -84,7 +84,7 @@ test('T-06: a Low incident can be classified Low, with the AIG-OPS-03 v1.6 Low i
   assert.ok(G.LISTS.ops03Severity.includes('Low'));
 });
 
-test('W-04: the §4.7.17 mandatory triggers are offered and set at least High', () => {
+test('W-04: the §6.8.4.2 mandatory triggers are offered and set at least High', () => {
   const para = targets.forms.ops03PartA.mandatoryTriggers;
   const boxes = [...html.matchAll(/data-severity="High" data-mandatory><span>([^<]+)<\/span>/g)].map((m) => m[1]);
   assert.deepEqual(boxes, G.MANDATORY_INCIDENT_TRIGGERS);

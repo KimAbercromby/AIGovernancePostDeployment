@@ -246,6 +246,7 @@
         "Contact email",
         "Date & time identified",
         "AI system / model name",
+        "Incident reference",
         "AIR-ID",
         "Affected UC-ID(s)",
         "Describe the incident: what occurred, when, how it came to light, and what the AI system was doing",
@@ -308,6 +309,7 @@
         "Meeting / written-decision reference",
         "Decision",
         "UC-ID decision schedule (repeat for each use)",
+        "Response if deferred or rejected (failed evaluation)",
         "Priority override (only if this record authorises one)"
       ]
     }
@@ -481,7 +483,7 @@
     "High": "Significant operational, legal, ethical or reputational impact. Indicators: material bias findings, significant model drift, operational disruption, security weaknesses, repeated control failures or significant service impacts.",
     "Critical": "Actual or potential harm to individuals, major legal/reputational exposure or statutory breach. Indicators: data breaches, unlawful automated decision-making, significant impacts on vulnerable individuals, major regulatory concerns, widespread service failure or substantial media scrutiny."
   };
-  // AIG-OPS-03 Part A §4 / Playbook §4.7.17 mandatory triggers (W-04): escalate to
+  // AIG-OPS-03 Part A §4 / Playbook §6.8.4.2 mandatory triggers (W-04): escalate to
   // the AI Governance Lead immediately, consider a precautionary pause, at least High.
   const MANDATORY_INCIDENT_TRIGGERS = [
     "Significant bias resulting in adverse outcomes",
