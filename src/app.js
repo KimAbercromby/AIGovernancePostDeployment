@@ -158,7 +158,7 @@
       indicators.length ? "<p><strong>Selected indicators:</strong> " + safe(indicators.join("; ")) + "</p>" :
         "<p>No severity indicator selected; the Provisional severity column is left blank for the Service Owner.</p>",
       assessment.aggregated ? "<p>Aggregation raised the provisional floor by one level.</p>" : "",
-      mandatory.length ? '<div class="caution"><strong>Mandatory trigger (Playbook §4.7.17):</strong> ' + safe(mandatory.join("; ")) +
+      mandatory.length ? '<div class="caution"><strong>Mandatory trigger (Playbook §6.8.4.2):</strong> ' + safe(mandatory.join("; ")) +
         ". Escalate to the AI Governance Lead immediately (the same working day), whatever the provisional severity, consider a precautionary pause, and classify the incident at least High.</div>" : "",
       paused ? '<div class="caution"><strong>Precautionary pause applied</strong> by ' + safe(value("i-pause-by")) +
         ". Log it in AIG-DEC-04 as Event type “Precautionary pause (containment)” with Outcome “Paused — pending decision” (a Gate events row is prepared below). Continued suspension, resumption or withdrawal is decided by the officer or forum with confirmed delegation (Playbook §4.7.17).</div>" : "",
@@ -180,6 +180,7 @@
       "Contact email": value("i-email"),
       "Date & time identified": G.formatDateTime(value("i-date")),
       "AI system / model name": value("i-system"),
+      "Incident reference": value("i-incident-ref"),
       "AIR-ID": value("i-air"),
       "Affected UC-ID(s)": affectedUcIds,
       "Describe the incident: what occurred, when, how it came to light, and what the AI system was doing":
@@ -208,6 +209,7 @@
     const partANotes = [
       "Section 3 tick boxes: ☒ ticked, ☐ not ticked",
       "Use scope: " + (ucScope || "Unknown") + ". Unknown is not shared scope or approval; a shared system identifier alone does not establish scope",
+      value("i-incident-ref") ? "" : "Incident reference blank: the AI Governance Lead assigns it (INC-nnnn) on receipt; never invent one",
       value("i-air") ? "AIR-ID user-confirmed against current AIG-INV-04; never invent one" : "AIR-ID blank (not known); never invent one",
       "Provisional severity: " + assessment.level + (indicators.length ? " from indicators: " + indicators.join("; ") : " (no indicator selected)") +
         (assessment.aggregated ? "; aggregation raised it one level" : "") +
@@ -218,7 +220,7 @@
       "Review free text for unnecessary personal data before transfer",
       G.screeningNote(screening)
     ];
-    if (mandatory.length) partANotes.push("§4.7.17 mandatory trigger selected (" + mandatory.join("; ") + "): escalate to the AI Governance Lead immediately, consider a precautionary pause, classify at least High");
+    if (mandatory.length) partANotes.push("§6.8.4.2 mandatory trigger selected (" + mandatory.join("; ") + "): escalate to the AI Governance Lead immediately, consider a precautionary pause, classify at least High");
     const outputs = [csvDownload("ops03PartA", "AIG-OPS-03 Part A (.csv)", "AIG-OPS-03_PartA",
       [{ values: partAValues, notes: partANotes }], value("i-air"))];
     // v3.9.2 (W-06): the precautionary pause as an AIG-DEC-04 Gate events row.
@@ -543,7 +545,8 @@
             " | conditions: " + blank([value("e-permitted-conditions"), value("e-condition")].filter(Boolean).join("; ")) +
             " | delegated authority: " + blank(value("e-authority")) +
             " | effective/expiry/review: ____" +
-            " | Gate Event ID: " + blank(value("e-eventid")) : "",
+            " | Gate Event ID: " + blank(value("e-eventid")) +
+            " | residual risk accepted and treatment plan approved (AIG-ASS-02 tier/score; Playbook §4.4.8): ____, accepted by ____, valid until ____" : "",
           "Priority override (only if this record authorises one)": value("e-type") === "Priority override" ?
             "AIR-ID / UC-ID: " + air + (value("e-uc-id") ? " / " + value("e-uc-id") : "") +
             " | AGPI priority before: " + blank(value("e-priority-before")) +

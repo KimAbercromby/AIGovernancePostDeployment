@@ -140,7 +140,7 @@ ticks = [t.strip() for p in paras if p.startswith("☐") and ("Residents" in p o
 i4 = next(i for i, r in enumerate(rows) if r[0].startswith("4."))
 iB = next(i for i, r in enumerate(rows) if r[0].startswith("PART B"))
 sec4 = [r[0] for r in rows[i4 + 1:iB] if len(r) == 2]
-partA = ["Reported by", "Role / team", "Contact email", "Date & time identified", "AI system / model name", "AIR-ID", "Affected UC-ID(s)",
+partA = ["Reported by", "Role / team", "Contact email", "Date & time identified", "AI system / model name", "Incident reference", "AIR-ID", "Affected UC-ID(s)",
          desc2, "How was it identified?", "Is the incident ongoing?", "Event classification"] + ticks + [desc3] + sec4
 for x in partA:
     assert x in lab or x in paras or x in ticks, x
@@ -153,7 +153,7 @@ out["forms"]["ops03PartA"] = {
     "tickBoxes": ticks, "prompts": {k: lab[k] for k in partA if k in lab},
     "escalation": {k: v[2] for k, v in sev.items()},
     "whenItApplies": {k: v[1] for k, v in sev.items()},
-    "mandatoryTriggers": next(p for p in paras if p.startswith("Mandatory triggers (Playbook §4.7.17")),
+    "mandatoryTriggers": next(p for p in paras if p.startswith("Mandatory triggers (Playbook §6.8.4.2")),
 }
 out["forms"]["ops03PartB8"] = {"file": "AIG-OPS-03_AI_Incident_Report_Form.docx", "section": "PART B — 8. Notification and Closure (form order)",
                                "fields": s8, "prompts": {k: lab[k] for k in s8}}

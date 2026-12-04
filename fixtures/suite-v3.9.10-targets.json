@@ -1045,6 +1045,7 @@
     "Contact email",
     "Date & time identified",
     "AI system / model name",
+    "Incident reference",
     "AIR-ID",
     "Affected UC-ID(s)",
     "Describe the incident: what occurred, when, how it came to light, and what the AI system was doing",
@@ -1084,6 +1085,7 @@
     "Contact email": "",
     "Date & time identified": "",
     "AI system / model name": "",
+    "Incident reference": "INC-nnnn — assigned by the AI Governance Lead on receipt; cite it in AIG-DEC-04, AIG-OPS-02 and AIG-AIMS-08",
     "AIR-ID": "AIR-XXXX (if known)",
     "Affected UC-ID(s)": "List each known affected use; use Unknown when scope is not yet established.",
     "How was it identified?": "e.g. monitoring, user feedback, complaint, audit, supplier notice",
@@ -1109,7 +1111,7 @@
     "High": "Significant operational, legal, ethical or reputational impact. Indicators: material bias findings, significant model drift, operational disruption, security weaknesses, repeated control failures or significant service impacts.",
     "Critical": "Actual or potential harm to individuals, major legal/reputational exposure or statutory breach. Indicators: data breaches, unlawful automated decision-making, significant impacts on vulnerable individuals, major regulatory concerns, widespread service failure or substantial media scrutiny."
    },
-   "mandatoryTriggers": "Mandatory triggers (Playbook §4.7.17; Proposed — for Council confirmation): significant bias resulting in adverse outcomes, a data protection breach involving AI-processed data, a security incident affecting AI system integrity, or a governance failure indicating an inadequate control environment. Escalate to the AI Governance Lead immediately (the same working day), whatever the provisional severity, consider a precautionary pause, and classify the incident at least High."
+   "mandatoryTriggers": "Mandatory triggers (Playbook §6.8.4.2; Proposed — for Council confirmation): significant bias resulting in adverse outcomes, a data protection breach involving AI-processed data, a security incident affecting AI system integrity, or a governance failure indicating an inadequate control environment. Escalate to the AI Governance Lead immediately (the same working day), whatever the provisional severity, consider a precautionary pause, and classify the incident at least High."
   },
   "ops03PartB8": {
    "file": "AIG-OPS-03_AI_Incident_Report_Form.docx",
@@ -1164,6 +1166,7 @@
     "Meeting / written-decision reference",
     "Decision",
     "UC-ID decision schedule (repeat for each use)",
+    "Response if deferred or rejected (failed evaluation)",
     "Priority override (only if this record authorises one)"
    ],
    "prompts": {
@@ -1177,7 +1180,8 @@
     "Decision authority / delegation reference": "Terms of reference, scheme of delegation or delegated limit relied upon",
     "Meeting / written-decision reference": "Agenda/minute reference or controlled written-decision location",
     "Decision": "No global/system outcome. Record a separate decision outcome for each covered UC-ID in the schedule below.",
-    "UC-ID decision schedule (repeat for each use)": "UC-ID: ____ | decision scope: UC-ID specific / Shared system baseline (a shared baseline decision is not use approval) | decision date: ____ | outcome: Approved / Approved with conditions / Deferred / Rejected / Suspended / Retired | exact scope/exclusions: ____ | assessment/risk: ____ | conditions: ____ | delegated authority: ____ | effective/expiry/review: ____ | Gate Event ID: ____",
+    "UC-ID decision schedule (repeat for each use)": "UC-ID: ____ | decision scope: UC-ID specific / Shared system baseline (a shared baseline decision is not use approval) | decision date: ____ | outcome: Approved / Approved with conditions / Deferred / Rejected / Suspended / Retired | exact scope/exclusions: ____ | assessment/risk: ____ | conditions: ____ | delegated authority: ____ | effective/expiry/review: ____ | Gate Event ID: ____ | residual risk accepted and treatment plan approved (AIG-ASS-02 tier/score; Playbook §4.4.8): Yes / No, accepted by ____, valid until ____",
+    "Response if deferred or rejected (failed evaluation)": "For each affected UC-ID, record the response: reconsider the intended use, adjust the performance requirements, or implement further mitigations (recorded in AIG-ASS-02), with owner and due date (ISO/IEC 42001 A.6.2.4; Proposed — for Council confirmation).",
     "Priority override (only if this record authorises one)": "AIR-ID / UC-ID: ____ | AGPI priority before: ____ | priority after: ____ | reason: ____ | delegated authority: ____ | Assurance priority update reference: ____ | Gate Event ID (Event type “Priority override”): ____. The AGPI score is not changed; the override is this decision."
    }
   }
