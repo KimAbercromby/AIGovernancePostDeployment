@@ -1146,7 +1146,7 @@
     "AIG-OPS-02 monitoring record updated?": "Yes / No / N/A — record incident/near miss outcome and any changed monitoring requirement against the AIR-ID",
     "Risk reassessment required?": "Yes / No — mandatory documented consideration for material incidents, threshold breaches, recurring complaint patterns or adverse override trends",
     "Residual risk / risk tier changed?": "Yes / No — if Yes, update AIG-ASS-02 and current state in AIG-INV-04",
-    "Governance re-entry / Gate Log event required?": "Yes / No — if Yes, record decision/event in AIG-DEC-04",
+    "Governance re-entry / Gate Log event required?": "Yes / No — if Yes, record the decision in AIG-DEC-03 and the event in AIG-DEC-04",
     "Lessons learned captured?": "Yes / No — fed into continuous improvement",
     "Incident closed (date)": ""
    }
