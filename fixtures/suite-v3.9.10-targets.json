@@ -368,6 +368,7 @@
      "Incident",
      "Monitoring",
      "Complaint",
+     "Concern (AIG-GOV-07)",
      "External / regulator",
      "Self-identified",
      "Other"
@@ -1085,7 +1086,7 @@
     "Contact email": "",
     "Date & time identified": "",
     "AI system / model name": "",
-    "Incident reference": "INC-nnnn — assigned by the AI Governance Lead on receipt; cite it in AIG-DEC-04, AIG-OPS-02 and AIG-AIMS-08",
+    "Incident reference": "INC-nnnn — assigned by the AI Governance Lead on receipt and logged as one row in the AI Register Evidence index (AIG-INV-04, Type / subject “Incident report”; confirmed severity and date closed in Notes), which is the incident list; cite it in AIG-DEC-04, AIG-OPS-02 and AIG-AIMS-08",
     "AIR-ID": "AIR-XXXX (if known)",
     "Affected UC-ID(s)": "List each known affected use; use Unknown when scope is not yet established.",
     "How was it identified?": "e.g. monitoring, user feedback, complaint, audit, supplier notice",
