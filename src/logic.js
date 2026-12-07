@@ -264,6 +264,7 @@
         "Describe the actual or potential impact and the approximate number of people affected",
         "Provisional severity",
         "Immediate action taken",
+        "Wrong answer to a person, or supplier-run system",
         "Precautionary pause applied? Gate Log event ID",
         "Suspected personal data breach?",
         "Security or safeguarding concern?",
