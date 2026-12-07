@@ -196,6 +196,7 @@
         "\nDecision impact: " + value("i-decision-impact"),
       "Provisional severity": G.SEVERITY_ORDER.includes(assessment.level) ? assessment.level : "",
       "Immediate action taken": value("i-action"),
+      "Wrong answer to a person, or supplier-run system": value("i-redress"),
       "Precautionary pause applied? Gate Log event ID": value("i-pause") === "Yes" ?
         "Yes. Applied by " + value("i-pause-by") + " on " + G.formatDateTime(value("i-pause-at")) +
         ". AIG-DEC-04 Gate events ID: " + (value("i-pause-event") || "to be logged (Precautionary pause (containment), Paused — pending decision)") :
