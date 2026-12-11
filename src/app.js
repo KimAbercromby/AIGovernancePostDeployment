@@ -605,6 +605,7 @@
       '<div class="' + (mandatory ? "caution" : "positive") + '"><strong>' +
         (mandatory ? "Documented reassessment indicated" : "No selected trigger") + "</strong>" +
         (mandatory ? " · " + safe(triggers.join("; ")) : " · Owner still reviews this change; no trigger selected is not assurance of safety.") + "</div>",
+      changeTriggerKeys().indexOf("authority") !== -1 ? '<div class="caution"><strong>Check the UC-ID</strong> · Autonomous action authority changed: if this use could only produce outputs before, it takes a new UC-ID with its own decision, and the existing UC-ID keeps its decision or is retired at Gate 8. Wider authority for a use that could already act stays on this UC-ID (Playbook §3.10.5). Check the UC-ID before using these drafts.</div>' : "",
       risk ? "<p>AIG-ASS-02 arithmetic: inherent risk = L × highest confirmed impact = " + safe(risk.inherent) +
         " (<strong>" + safe(risk.inherentTier) + "</strong>); residual risk = inherent × (C ÷ 5) = " + safe(risk.residual) +
         " (<strong>" + safe(risk.residualTier) + "</strong>). Bands: Low 1–5, Medium 6–10, High 11–15, Critical 16–25. " +
