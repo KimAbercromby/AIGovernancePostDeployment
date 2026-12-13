@@ -182,6 +182,7 @@
             <label class="field">AI system / model name<input id="i-system" type="text" autocomplete="off"></label>
             <label class="field">Use scope<select id="i-use-scope"><option value="">Select or mark unknown</option><option>UC-ID specific</option><option>Shared system baseline</option><option>Unknown</option></select><small>Unknown remains unknown; do not treat a system baseline as use approval.</small></label>
             <label class="field">Affected UC-ID, if known<input id="i-uc-id" type="text" placeholder="Required only for UC-ID-specific incident scope"><small>Recorded in AIG-OPS-03 “Affected UC-ID(s)”; Unknown scope is recorded as Unknown.</small></label>
+            <label class="field">AG-ID and Action ID(s), if an agent acted<input id="i-agent-action" type="text" placeholder="AG-nnnn; each Action ID from AIG-AGT-06"><small>Recorded in AIG-OPS-03 “Agent and action (if an agent acted)”; leave blank if no agent was involved.</small></label>
             <label class="field">AIR-ID, if known<input id="i-air" type="text" placeholder="AIR-XXXX — use only an ID verified in AIG-INV-04"></label>
             <label class="check"><input id="i-air-verified" type="checkbox"><span>If entered, this existing AIR-ID was checked against the AIG-INV-04 Register.</span></label>
             <label class="field">Reported by<input id="i-reporter" type="text" autocomplete="name"></label>

@@ -121,6 +121,9 @@ test('W-06: precautionary pause is a Gate Log containment event with V and W, no
   // AIG-OPS-03 v1.6 Part A row and the incident-tab pause fields.
   assert.ok(targets.forms.ops03PartA.fields.includes('Precautionary pause applied? Gate Log event ID'));
   assert.deepEqual(G.TARGETS.ops03PartA.fields, targets.forms.ops03PartA.fields);
+  // AIG-OPS-03 section 1 agent and action row (13 Dec 2026), straight after Affected UC-ID(s).
+  const f3 = targets.forms.ops03PartA.fields;
+  assert.equal(f3[f3.indexOf('Affected UC-ID(s)') + 1], 'Agent and action (if an agent acted)');
   const incident = {
     system: 'x', reporter: 'x', role: 'x', email: 'a@b.cd', identifiedAt: '2026-09-29T10:00', classification: 'Incident', happened: 'x', when: 'x',
     discovery: 'x', aiActivity: 'x', affected: 'x', impact: 'x', dataImpact: 'x', decisionImpact: 'x', useScope: 'Unknown', ongoing: 'Yes',
