@@ -140,7 +140,7 @@ ticks = [t.strip() for p in paras if p.startswith("☐") and ("Residents" in p o
 i4 = next(i for i, r in enumerate(rows) if r[0].startswith("4."))
 iB = next(i for i, r in enumerate(rows) if r[0].startswith("PART B"))
 sec4 = [r[0] for r in rows[i4 + 1:iB] if len(r) == 2]
-partA = ["Reported by", "Role / team", "Contact email", "Date & time identified", "AI system / model name", "Incident reference", "AIR-ID", "Affected UC-ID(s)",
+partA = ["Reported by", "Role / team", "Contact email", "Date & time identified", "AI system / model name", "Incident reference", "AIR-ID", "Affected UC-ID(s)", "Agent and action (if an agent acted)",
          desc2, "How was it identified?", "Is the incident ongoing?", "Event classification"] + ticks + [desc3] + sec4
 for x in partA:
     assert x in lab or x in paras or x in ticks, x

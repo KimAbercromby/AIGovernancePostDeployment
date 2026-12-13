@@ -249,6 +249,7 @@
         "Incident reference",
         "AIR-ID",
         "Affected UC-ID(s)",
+        "Agent and action (if an agent acted)",
         "Describe the incident: what occurred, when, how it came to light, and what the AI system was doing",
         "How was it identified?",
         "Is the incident ongoing?",
