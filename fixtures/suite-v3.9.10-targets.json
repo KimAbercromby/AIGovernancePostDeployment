@@ -902,9 +902,9 @@
     [
      "UC-ID (blank only for explicit system baseline)",
      "",
+     "ASSESSOR INPUT",
      "Scope key",
-     "Enter stable UC-ID when this triage / risk assessment is use-specific.",
-     ""
+     "Enter stable UC-ID when this triage / risk assessment is use-specific."
     ],
     [
      "Triage / assessment scope",

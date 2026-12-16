@@ -376,7 +376,7 @@
     ["Agentic Escalations", "", "DERIVED — current Agentic Triage", "Step 5", "Escalation reasons."],
     ["Agentic Deployment Control", "", "DERIVED — current Agentic Triage", "Step 5 / final control", "Deployment constraint from agentic logic."],
     ["Agent Record (ASBOM) Ref", "", "AUTO — current Agentic Triage", "Step 5", "Reference entered by user."],
-    ["UC-ID (blank only for explicit system baseline)", "", "Scope key", "Enter stable UC-ID when this triage / risk assessment is use-specific.", ""],
+    ["UC-ID (blank only for explicit system baseline)", "", "ASSESSOR INPUT", "Scope key", "Enter stable UC-ID when this triage / risk assessment is use-specific."],
     ["Triage / assessment scope", "", "ASSESSOR INPUT", "Scope key", "Select UC-ID specific for a use assessment or Shared system baseline for shared controls. A shared baseline never approves a use."]
   ];
 
