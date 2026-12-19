@@ -280,7 +280,7 @@
       fields: [
         "Personal data breach confirmed?",
         "Controller awareness date and time",
-        "Risk to individuals' rights and freedoms",
+        "Risk to individuals’ rights and freedoms",
         "ICO notifiability decision and DPO advice",
         "ICO deadline and notification reference",
         "Data-subject notification decision",
