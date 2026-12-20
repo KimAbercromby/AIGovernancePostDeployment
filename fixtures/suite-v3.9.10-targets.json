@@ -1124,7 +1124,7 @@
    "fields": [
     "Personal data breach confirmed?",
     "Controller awareness date and time",
-    "Risk to individuals' rights and freedoms",
+    "Risk to individuals’ rights and freedoms",
     "ICO notifiability decision and DPO advice",
     "ICO deadline and notification reference",
     "Data-subject notification decision",
@@ -1141,7 +1141,7 @@
    "prompts": {
     "Personal data breach confirmed?": "Yes / No / Uncertain — DPO referral made at Part A §4 (date and DPO reference); the DPO and the data breach procedure lead",
     "Controller awareness date and time": "Record when the Council had a reasonable degree of certainty that a personal data breach occurred",
-    "Risk to individuals' rights and freedoms": "Assessment, rationale, assessor and date; record whether risk or high risk is likely",
+    "Risk to individuals’ rights and freedoms": "Assessment, rationale, assessor and date; record whether risk or high risk is likely",
     "ICO notifiability decision and DPO advice": "Notifiable / Not notifiable / Further assessment; rationale, decision owner and DPO advice reference",
     "ICO deadline and notification reference": "If notifiable, notify without undue delay and, where feasible, not later than 72 hours after becoming aware (UK GDPR Art 33); reasons for any delay must accompany a late notification. Record deadline, sent time and delay reasons",
     "Data-subject notification decision": "Required / Not required — where a high risk to individuals is likely, tell data subjects without undue delay (UK GDPR Art 34); high-risk rationale, message owner, date and evidence reference",

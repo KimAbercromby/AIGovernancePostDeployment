@@ -261,7 +261,7 @@
       outputs.push(csvDownload("ops03PartB8", "AIG-OPS-03 Part B §8 pointer (.csv)", "AIG-OPS-03_PartB_section8_pointer", [{
         values: {
           "Controller awareness date and time": G.formatDateTime(value("i-controller-awareness")),
-          "Risk to individuals' rights and freedoms": value("i-rights-risk") + "; assessor: " + value("i-rights-assessor") +
+          "Risk to individuals’ rights and freedoms": value("i-rights-risk") + "; assessor: " + value("i-rights-assessor") +
             "; date: " + value("i-rights-date"),
           "ICO notifiability decision and DPO advice": value("i-ico-decision") + "; rationale: " + value("i-ico-rationale") +
             "; decision owner: " + value("i-ico-owner") + "; DPO advice reference: " + value("i-dpo-ref")
