@@ -166,7 +166,7 @@
     "Target date",
     "Responsible role",
     "Plan state",
-    "N-A / waiver rationale and authority ref",
+    "N/A / waiver rationale and authority ref",
     "UC-ID scope(s) (blank only for explicit system baseline)",
     "Decision scope (UC-ID specific / Shared system baseline)",
     "Row check"
@@ -778,7 +778,7 @@
      "",
      "DERIVED — current web triage",
      "Step 3",
-     "Comprehensive / Enhanced / Standard / Proportionate. Risk Assessment C45 derives it from the governing tier and triggers only; the AGPI priority does not raise assurance depth (T1)."
+     "Comprehensive / Enhanced / Standard / Proportionate. Risk Assessment C45 derives it from the governing tier and triggers only; the AGPI priority does not raise assurance depth."
     ],
     [
      "Governance Status",

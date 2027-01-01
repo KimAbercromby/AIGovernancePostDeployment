@@ -79,7 +79,7 @@
         "Target date",
         "Responsible role",
         "Plan state",
-        "N-A / waiver rationale and authority ref",
+        "N/A / waiver rationale and authority ref",
         "UC-ID scope(s) (blank only for explicit system baseline)",
         "Decision scope (UC-ID specific / Shared system baseline)",
         "Row check"
@@ -358,7 +358,7 @@
     ["Mandatory Risk Floor", "", "DERIVED — current web triage", "Step 3 / 4", "Critical for statutory or agentic trigger; High for any other trigger; otherwise Low."],
     ["Effective Governance Tier", "", "DERIVED — current web triage", "Step 3 / 4", "Pre-control tier from web triage: highest of inherent tier, residual tier and mandatory risk floor (no control-based reduction). The confirmed tier in Risk Assessment C43 applies the Playbook §4.4.3 evidenced-control reduction, the impact floor (any confirmed Impact 5 → at least Medium) and the agentic floor."],
     ["Tier Floor Reason", "", "DERIVED — current web triage", "Step 3", "Explains inherent and/or mandatory uplift."],
-    ["Assurance Intensity", "", "DERIVED — current web triage", "Step 3", "Comprehensive / Enhanced / Standard / Proportionate. Risk Assessment C45 derives it from the governing tier and triggers only; the AGPI priority does not raise assurance depth (T1)."],
+    ["Assurance Intensity", "", "DERIVED — current web triage", "Step 3", "Comprehensive / Enhanced / Standard / Proportionate. Risk Assessment C45 derives it from the governing tier and triggers only; the AGPI priority does not raise assurance depth."],
     ["Governance Status", "", "DERIVED — current web triage", "Assessment status", "Triage complete; formal approvals pending."],
     ["Is Agent", "", "DERIVED — current web triage", "Step 5", "Yes if it can act, including when a human approves each action, or its capability is Agentic AI."],
     ["Agentic Consequence", "", "AUTO — current Agentic Triage", "Step 5", "0–5."],
@@ -1174,7 +1174,7 @@
       return "Clear the Gate Plan UC-ID unless its scope is explicitly UC-ID specific.";
     }
     if (planStarted && plan.some((item) => !item)) {
-      return "Complete every Gate Plan prompt, including source version and any N-A/waiver rationale and authority, or leave the plan blank.";
+      return "Complete every Gate Plan prompt, including source version and any N/A/waiver rationale and authority, or leave the plan blank.";
     }
     if (planStarted && !inList(data.planGate, LISTS.dec04Gates)) return "Select the Gate Plan Gate / forum from the AIG-DEC-04 list.";
     if (planStarted && !inList(data.planState, LISTS.dec04PlanState)) return "Select the Plan state: Planned, Complete, Superseded or Cancelled.";
