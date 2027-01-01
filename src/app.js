@@ -450,7 +450,7 @@
           "Target date": value("p-date"),
           "Responsible role": value("p-owner"),
           "Plan state": value("p-state"),
-          "N-A / waiver rationale and authority ref": value("p-waiver"),
+          "N/A / waiver rationale and authority ref": value("p-waiver"),
           "UC-ID scope(s) (blank only for explicit system baseline)": value("p-use-scope") === "UC-ID specific" ? value("p-uc-id") : "",
           "Decision scope (UC-ID specific / Shared system baseline)": G.scopeValue(value("p-use-scope"))
         },
